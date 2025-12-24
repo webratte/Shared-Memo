@@ -34,6 +34,22 @@ function changeLanguage() {
                strMessageDraft = "\nUn changement de " + window.updateUser +" vient d'arriver.\nVotre texte a été temporairement enregistré en tant que brouillon.\n\n!! ATTENTIONNÉ !!\nIl sera perdu à la fermeture de l'application si le mémo n'est pas envoyé."
                strDraftButton = "  Afficher le brouillon  ";
           }
+          else if (browserLang == "hu") {
+               //Hungarian
+               strSendMemo = "Mentés";
+               strWasSent = "Mentve";
+               strPreviousUpdate = "Változatok";
+               strEditMemo = "Szerkesztés";
+               strLast = "Utolsó";
+               strThis = "Ezen";
+               strUpdate = " változtatás tőle ";
+               strCancel = "Mégsem";
+               strSetTitle = "Cím mentése";
+               strYourUpdate = "Saját piszkozat:";
+               strIncomUpdate = "Az újonnan beérkezett változtatás \"" + window.updateUser +"\" szerkesztőtől:";
+               strMessageDraft = "\nÚj változtatást küldött \"" + window.updateUser +"\".\nA saját változat piszkozatként olvasható.\n\n!! FIGYELEM !!\nElveszik bezáráskor amennyiben nem kerül változtatásra és mentésre."
+               strDraftButton = "  Piszkozat megtekintése  ";
+          }
           else {
                //fallback
                strSendMemo = "Send Memo";
